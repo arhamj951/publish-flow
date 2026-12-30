@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "A publishing workflow you can click through: a send-for-review wizard, reviewer sign-off, approvals that reset on edit, and scheduled review reminders.",
+  "description": "A publishing workflow you can click through: a board by stage, reviewer sign-off tied to the exact wording, comments, undo, and review reminders.",
   "author": "Arham Jamshaid",
   "license": "MIT",
   "scripts": {
