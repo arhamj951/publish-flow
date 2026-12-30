@@ -6,7 +6,7 @@ A small team handbook with a real publishing workflow you can click through. Pla
 
 ![Publish Flow: handbook pages on a board with columns for draft, in review, approved, published and review due, with a switcher for acting as each person above it](docs/screenshot.png)
 
-I rebuilt a content publishing workflow (the publish wizard, reviewer sign-off and review reminders) in production. This is a standalone rebuild of the idea, written from scratch. There's no AI in this one: it's about getting the rules right.
+An original app, designed and written from scratch. It explores how review, sign-off and reminders can keep published pages trustworthy. There's no AI in this one.
 
 ## What you can do
 
